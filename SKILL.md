@@ -69,10 +69,24 @@ tushare是一个财经数据接口包，拥有丰富的数据内容，如股票�
 
 ## 快速上手
 
-- 安装python运行环境(推荐python3.7+)，并安装tushare依赖包(推荐从清华pypi镜像安装)。
+- 安装 Python 运行环境（需要 Python 3.9 或更高版本）。
+
+- 安装 Tushare Python SDK（推荐使用清华 PyPI 镜像）。
 
 ```bash
-pip install tushare -i https://pypi.tuna.tsinghua.edu.cn/simple
+python3 -m pip install tushare -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
+
+- 安装本 skill 依赖的 [tushare-cli](https://github.com/kia69028/tushare-cli)。从 GitHub 安装时还需要本机已安装 Git。
+
+```bash
+python3 -m pip install git+https://github.com/kia69028/tushare-cli.git
+```
+
+- 安装完成后，可以运行以下命令检查 `tushare-cli` 是否可用。该命令只列出接口，不消耗积分。
+
+```bash
+tushare list --head 5
 ```
 
 - Tushare官网注册，获取token，并配置环境变量。 [注册地址](https://tushare.pro/register)
